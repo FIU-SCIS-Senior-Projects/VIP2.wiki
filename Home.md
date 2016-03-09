@@ -1,6 +1,6 @@
 Welcome to the VIP2 wiki!
 
 # Guidelines
- - [CSS & Sass](https://npusgithub.emrsn.org/taf-platform/ui-console/wiki/CSS-&-Sass-Guidelines)
- - [JavaScript](https://npusgithub.emrsn.org/taf-platform/ui-console/wiki/JavaScript-Guidelines)
- - [AngularJS] (https://npusgithub.emrsn.org/taf-platform/ui-console/wiki/AngularJS-Guidelines)
+ - [CSS & Sass](https://github.com/FIU-SCIS-Senior-Projects/VIP2/wiki/CSS-&-Sass-Guidelines)
+ - [JavaScript](https://github.com/FIU-SCIS-Senior-Projects/VIP2/wiki/JavaScript-Guidelines)
+ - [AngularJS] (https://github.com/FIU-SCIS-Senior-Projects/VIP2/wiki/AngularJS-Guidelines)
